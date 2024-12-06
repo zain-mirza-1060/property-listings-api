@@ -1,0 +1,33 @@
+[flake8]
+max-line-length = 88
+ignore = E501, W291, E128, W503, W504, E203
+max-complexity = 15
+
+select =
+    E,
+    W,
+    F,
+    C90,
+
+exclude =
+    .git,
+    __pycache__,
+    .venv,
+    venv,
+    build,
+    dist,
+    *.egg,
+    migrations,
+
+per-file-ignores =
+    tests/*.py: E501, F401, F811
+    __init__.py: F401
+    conftest.py: F401, F811
+    app/core/logging.py: C901
+    app/core/utilities.py: C901
+    app/core/validation.py: C901
+    app/main.py: C901
+
+show-source = true
+statistics = true
+count = true
